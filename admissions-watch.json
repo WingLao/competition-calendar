@@ -1,7 +1,7 @@
 {
  "title": "升學加分條文追蹤",
  "note": "每週一由雲端排程按 ROUTINE.md 第 6 節檢查。known＝上次確認的內容；有變動時更新 known 及 checked，並在 news 最前面加一則。",
- "checked": "2026-10-14",
+ "checked": "2026-12-14",
  "items": [
   {
    "id": "polyu-stars",
@@ -11,7 +11,7 @@
    "watch": "接受的成就範疇、例子（國際奧賽、RoboCup、ISEF 等）、非本地申請人資格、申請期限、可得待遇（直接錄取／有條件錄取／加分）",
    "known": "歡迎非本地申請人；按成就規模及重要性評核；最多填 3 項，須官方證明；可獲直接錄取、有條件錄取或加分；頁面未列 2027 入學期限",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "hkust-baas",
@@ -21,7 +21,7 @@
    "watch": "範疇、非 JUPAS 申請人待遇、獎學金金額、優先批次及截止日期、是否適用澳門學生",
    "known": "全球申請人可用（不適用內地高考生）；非 JUPAS 可調整有條件錄取要求；一次性獎學金 HK$50,000；優先批次 2026-11-25；滾動招生至 2027-01-08",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "hkust-olympiad",
@@ -31,7 +31,7 @@
    "watch": "指定奧賽名單（IOI、APIO 等）、金額、提名方式、國籍限制",
    "known": "IMO、IPhO、IChO、IBO、IOI、APMO、APIO、APhO；國際金牌全額學費＋每年 HK$60,000，國際銀牌全額學費，亞洲金牌全額學費＋每年 HK$30,000；毋須申請，由學院提名；未限國籍",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "hkust-science-faq",
@@ -91,7 +91,7 @@
    "watch": "是否新增比賽加分（本地 Non-JUPAS 頁有 S.T. Yau、數學奧賽等加分）",
    "known": "澳門頁沒有比賽加分條文；本地 Non-JUPAS 頁的競賽加分不適用澳門學生",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "cuhk-scholarship",
@@ -141,7 +141,7 @@
    "watch": "各計劃是否接受非本地申請人、比賽／才能條件",
    "known": "見指南第 6 節；未見澳門學生比賽加分條文",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "eduhk-nonlocal",
@@ -169,9 +169,9 @@
    "name": "澳大加分計劃（聯考）",
    "url": "https://reg.um.edu.mo/admissions/macao-students/admission-examination/rules/bonus-scheme/?lang=zh-hant",
    "watch": "下一學年加分清單（比賽名單、加分值）、新增或刪除的比賽",
-   "known": "2027/2028 加分計劃（指南第 3.1 節）",
+   "known": "2027/2028 加分計劃：網上報名 2027-01-18 至 01-29；須同時完成入學考試報名（2027-01-06 至 01-20）；合格申請人於入學考試科目加 20 至 50 分",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "um-pra",
@@ -241,7 +241,7 @@
    "watch": "加分比賽及分值",
    "known": "見指南第 2 節",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "must-talent",
@@ -249,9 +249,9 @@
    "name": "科大特長生招生簡章",
    "url": "https://ugadmissions.must.edu.mo/page/id-1299.html",
    "watch": "新學年（2027-2028）特長生簡章上架、比賽要求",
-   "known": "現有 2026-2027 學年特長生簡章；留意 2027-2028 版本",
+   "known": "2026-2027 學年特長生簡章；2027/2028 招生日程已上架：四校聯考筆試入學報名 2027-01-06 至 01-20，直接入學 2027-01-27 至 04-20；2027-2028 特長生簡章未確認",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "utm-local",
@@ -269,9 +269,9 @@
    "name": "教青局內地高校保送／招生簡介",
    "url": "https://appl2.dsedj.gov.mo/ChinaUEnrollment/UPublic/EnrollmentBrief.jsp",
    "watch": "2027 年澳門保送生簡章（清華、北大、浙大、上交、復旦等）上架、比賽或獎項條件",
-   "known": "已有 2026 澳門保送生五校簡章（指南第 5.1 節）；留意 2027 版",
+   "known": "2027 年招收澳門保送生之普通高校名單已上架（逾 100 所高校，列明名額、考試要求及各校 2027 招生簡章連結）",
    "priority": true,
-   "checked": "2026-10-14"
+   "checked": "2026-12-14"
   },
   {
    "id": "joint-exam",
@@ -294,5 +294,12 @@
    "checked": "2026-10-14"
   }
  ],
- "news": []
+ "news": [
+  {
+   "date": "2026-12-14",
+   "id": "dsedj-baosong",
+   "text": "教青局保送生系統已上架「2027年招收澳門保送生之普通高校名單」。",
+   "url": "https://appl2.dsedj.gov.mo/ChinaUEnrollment/UPublic/EnrollmentBrief.jsp"
+  }
+ ]
 }
